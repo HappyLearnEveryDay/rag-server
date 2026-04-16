@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -r \"func.*Retrieve\" /home/administrator/projects/rag-skill/WeKnora/internal/handler/*.go)",
+      "Bash(xargs basename *)"
+    ]
+  }
+}
